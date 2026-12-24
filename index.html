@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0C0708">
+  <meta name="description" content="I’PORT — независимый подбор iPhone под задачу и бюджет. Подбор модели, выкуп и обмен телефона с доплатой. Актуальные объявления и отзывы — на Авито.">
+  <title>I’PORT — подбор iPhone, выкуп и обмен</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231E1114'/%3E%3Crect x='20' y='14' width='24' height='36' rx='8' fill='none' stroke='%23C2415A' stroke-width='3'/%3E%3Ccircle cx='32' cy='43' r='2.5' fill='%23C2415A'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<!-- ============ SVG-справочник: градиенты и символы смартфонов ============ -->
+<svg class="svg-defs" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- Корпус: титан / графит -->
+    <linearGradient id="ti-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4E4348"/>
+      <stop offset="0.22" stop-color="#2C2226"/>
+      <stop offset="0.5" stop-color="#40343A"/>
+      <stop offset="0.76" stop-color="#1E1518"/>
+      <stop offset="1" stop-color="#3A2F34"/>
+    </linearGradient>
+    <linearGradient id="ti-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3DCE0" stop-opacity="0.85"/>
+      <stop offset="0.35" stop-color="#8A5A64" stop-opacity="0.5"/>
+      <stop offset="0.7" stop-color="#C2415A" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4A2F35" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="glass-sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#C2415A" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="0.36" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#A85D6E"/>
+      <stop offset="0.3" stop-color="#3A1C26"/>
+      <stop offset="0.72" stop-color="#0C0A14"/>
+      <stop offset="1" stop-color="#241016"/>
+    </radialGradient>
+    <radialGradient id="flash" cx="0.4" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#FFF6D8"/>
+      <stop offset="0.6" stop-color="#C9B98A"/>
+      <stop offset="1" stop-color="#5A5236"/>
+    </radialGradient>
+
+    <!-- Экран -->
+    <linearGradient id="scr-frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#42343A"/>
+      <stop offset="0.45" stop-color="#1B1216"/>
+      <stop offset="0.8" stop-color="#2E2024"/>
+      <stop offset="1" stop-color="#150D10"/>
+    </linearGradient>
+    <linearGradient id="scr-wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8C1F3A"/>
+      <stop offset="0.34" stop-color="#4A0F22"/>
+      <stop offset="0.68" stop-color="#1A0A10"/>
+      <stop offset="1" stop-color="#070405"/>
+    </linearGradient>
+    <radialGradient id="scr-bloom" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F5E4E7" stop-opacity="0.85"/>
+      <stop offset="0.45" stop-color="#9B2440" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#9B2440" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scr-glare" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="0.35" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Свечение связи в блоке обмена -->
+    <linearGradient id="bridgeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C2415A" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#F5E4E7"/>
+      <stop offset="0.7" stop-color="#9B2440"/>
+      <stop offset="1" stop-color="#C2415A" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Смартфон, вид сзади -->
+    <symbol id="phone-back" viewBox="0 0 260 540">
+      <rect x="5" y="5" width="250" height="530" rx="46" fill="url(#ti-body)"/>
+      <rect x="5" y="5" width="250" height="530" rx="46" fill="none" stroke="url(#ti-edge)" stroke-width="1.6"/>
+      <rect x="9" y="9" width="242" height="522" rx="43" fill="none" stroke="rgba(255,255,255,0.06)"/>
+      <!-- боковые кнопки -->
+      <rect x="2" y="132" width="5" height="30" rx="2.5" fill="#4A3236"/>
+      <rect x="2" y="176" width="5" height="54" rx="2.5" fill="#4A3236"/>
+      <rect x="2" y="240" width="5" height="54" rx="2.5" fill="#4A3236"/>
+      <rect x="253" y="196" width="5" height="76" rx="2.5" fill="#4A3236"/>
+      <!-- стеклянный отблеск -->
+      <path d="M5 176 C 90 120, 180 60, 255 26 L255 116 C 180 150, 92 214, 5 268 Z" fill="url(#glass-sheen)" opacity="0.55"/>
+      <!-- блок камер -->
+      <rect x="22" y="22" width="128" height="128" rx="36" fill="#1C1013"/>
+      <rect x="22" y="22" width="128" height="128" rx="36" fill="none" stroke="rgba(255,255,255,0.1)"/>
+      <rect x="26.5" y="26.5" width="119" height="119" rx="32.5" fill="none" stroke="rgba(255,255,255,0.035)"/>
+      <g>
+        <circle cx="60" cy="60" r="22.5" fill="#0B0912" stroke="rgba(255,255,255,0.16)"/>
+        <circle cx="60" cy="60" r="16" fill="url(#lens)"/>
+        <circle cx="60" cy="60" r="7.5" fill="#06050B" opacity="0.9"/>
+        <path d="M47.5 53.5 A16 16 0 0 1 60.5 45.5" fill="none" stroke="rgba(255, 232, 236,0.55)" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+      <g>
+        <circle cx="60" cy="112" r="22.5" fill="#0B0912" stroke="rgba(255,255,255,0.16)"/>
+        <circle cx="60" cy="112" r="16" fill="url(#lens)"/>
+        <circle cx="60" cy="112" r="7.5" fill="#06050B" opacity="0.9"/>
+        <path d="M47.5 105.5 A16 16 0 0 1 60.5 97.5" fill="none" stroke="rgba(255, 232, 236,0.45)" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+      <g>
+        <circle cx="113" cy="86" r="22.5" fill="#0B0912" stroke="rgba(255,255,255,0.16)"/>
+        <circle cx="113" cy="86" r="16" fill="url(#lens)"/>
+        <circle cx="113" cy="86" r="7.5" fill="#06050B" opacity="0.9"/>
+        <path d="M100.5 79.5 A16 16 0 0 1 113.5 71.5" fill="none" stroke="rgba(255, 232, 236,0.5)" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+      <circle cx="113" cy="42" r="6.5" fill="url(#flash)" opacity="0.9"/>
+      <circle cx="113" cy="128" r="3.2" fill="#241418" stroke="rgba(255,255,255,0.14)" stroke-width="0.8"/>
+      <!-- монограмма бренда: нейтральный геометрический знак -->
+      <g opacity="0.28">
+        <rect x="118" y="266" width="24" height="24" rx="8" transform="rotate(45 130 278)" fill="none" stroke="#F3E3E5" stroke-width="1.6"/>
+        <circle cx="130" cy="278" r="4" fill="#F3E3E5"/>
+      </g>
+      <rect x="5" y="5" width="250" height="530" rx="46" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="0.8" opacity="0.5"/>
+    </symbol>
+
+    <!-- Смартфон, вид спереди -->
+    <symbol id="phone-front" viewBox="0 0 260 540">
+      <rect x="4" y="4" width="252" height="532" rx="48" fill="url(#scr-frame)"/>
+      <rect x="4" y="4" width="252" height="532" rx="48" fill="none" stroke="url(#ti-edge)" stroke-width="1.8"/>
+      <rect x="2" y="160" width="5" height="34" rx="2.5" fill="#4A3236"/>
+      <rect x="2" y="206" width="5" height="56" rx="2.5" fill="#4A3236"/>
+      <rect x="253" y="220" width="5" height="80" rx="2.5" fill="#4A3236"/>
+      <!-- экран -->
+      <rect x="13" y="13" width="234" height="514" rx="39" fill="url(#scr-wall)"/>
+      <!-- обои: пятно света и дуги -->
+      <ellipse cx="150" cy="170" rx="150" ry="130" fill="url(#scr-bloom)" opacity="0.85"/>
+      <g opacity="0.35" fill="none" stroke="#F6E9EB" stroke-width="1.2">
+        <path d="M-10 330 C 70 250, 170 300, 250 210"/>
+        <path d="M-10 380 C 80 296, 180 344, 250 258"/>
+        <path d="M-10 430 C 90 342, 190 388, 250 306"/>
+      </g>
+      <ellipse cx="64" cy="420" rx="96" ry="70" fill="#7A1526" opacity="0.28"/>
+      <ellipse cx="210" cy="440" rx="70" ry="90" fill="#3A121C" opacity="0.55"/>
+      <!-- Dynamic Island -->
+      <rect x="94" y="30" width="72" height="22" rx="11" fill="#05040A"/>
+      <circle cx="152" cy="41" r="4.5" fill="#140C10"/>
+      <circle cx="152" cy="41" r="1.6" fill="#2A1A1F"/>
+      <!-- индикаторы интерфейса -->
+      <g opacity="0.5" fill="#E8E1FF">
+        <rect x="34" y="38" width="18" height="3" rx="1.5"/>
+        <rect x="196" y="38" width="8" height="3" rx="1.5"/>
+        <rect x="208" y="38" width="14" height="3" rx="1.5"/>
+      </g>
+      <!-- отблеск стекла -->
+      <path d="M13 120 C 70 92, 130 60, 247 34 L247 150 C 170 180, 90 232, 13 270 Z" fill="url(#scr-glare)" opacity="0.5"/>
+      <rect x="13" y="13" width="234" height="514" rx="39" fill="none" stroke="rgba(0,0,0,0.55)" stroke-width="1.2"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ Шапка ============ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a class="logo" href="#top" aria-label="I’PORT — на главную">
+      <span class="logo__mark" aria-hidden="true">I’</span>
+      <span class="logo__name">
+        <span class="logo__title" data-brand-name>I’PORT</span>
+        <span class="logo__tag" data-brand-tagline>Независимый подбор iPhone</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="nav__link" href="#podbor" data-nav-link>Подбор</a>
+      <a class="nav__link" href="#vykup" data-open="vykup">Выкуп</a>
+      <a class="nav__link" href="#obmen" data-nav-link>Обмен</a>
+      <a class="nav__link" href="#avito" data-nav-link>Авито</a>
+    </nav>
+
+    <a class="btn btn--primary btn--sm header__cta" href="#contacts" data-scroll>Связаться</a>
+
+    <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Мобильное меню -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Мобильная навигация">
+    <a class="mobile-menu__link" href="#podbor" data-mobile-link>Подбор <span>01</span></a>
+    <a class="mobile-menu__link" href="#vykup" data-open="vykup">Выкуп <span>02</span></a>
+    <a class="mobile-menu__link" href="#obmen" data-mobile-link>Обмен <span>03</span></a>
+    <a class="mobile-menu__link" href="#avito" data-mobile-link>Авито <span>04</span></a>
+    <a class="mobile-menu__link" href="#contacts" data-mobile-link>Контакты <span>05</span></a>
+  </nav>
+  <div class="mobile-menu__actions">
+    <button class="btn btn--primary btn--block" type="button" data-open="vykup">Оценить свой iPhone</button>
+    <button class="btn btn--ghost btn--block" type="button" data-open="obmen">Обмен с доплатой</button>
+  </div>
+  <p class="mobile-menu__note">Заявки уходят напрямую продавцу. Регистрация не нужна.</p>
+</div>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__bg">
+      <div class="hero__light" aria-hidden="true"></div>
+    </div>
+
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <span class="eyebrow" data-intro style="--intro-delay:80ms">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Подбор · Выкуп · Обмен
+        </span>
+
+        <h1 class="h1" data-intro style="--intro-delay:160ms">
+          <span class="h1__line">Ваш следующий</span>
+          <span class="h1__line"><em>iPhone.</em></span>
+        </h1>
+
+        <p class="lead" data-intro style="--intro-delay:260ms">
+          Подберём модель под ваши задачи и бюджет. Обсудим выкуп или обмен вашего телефона.
+        </p>
+
+        <div class="hero__actions" data-intro style="--intro-delay:360ms">
+          <a class="btn btn--primary" href="#podbor" data-scroll>
+            Подобрать iPhone
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <button class="btn btn--ghost" type="button" data-open="vykup">Оценить свой</button>
+        </div>
+
+        <div class="hero__meta" data-intro style="--intro-delay:460ms">
+          <a class="avito-link" href="#" data-avito-link target="_blank" rel="noopener nofollow">
+            Объявления на Авито
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <span class="hero__meta-sep" aria-hidden="true"></span>
+          <span class="hero__hint" data-city-hint>Москва · наличие уточняется в переписке</span>
+        </div>
+      </div>
+
+      <!-- Предметная композиция -->
+      <div class="hero-art" data-intro="art" style="--intro-delay:220ms" role="img"
+           aria-label="Иллюстрация: два смартфона iPhone — вид спереди и сзади, в графитовом корпусе с фиолетовым контровым светом.">
+        <div class="art-floor" aria-hidden="true"></div>
+
+        <svg class="art-orbits" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+          <g class="orbit-a">
+            <ellipse cx="300" cy="300" rx="282" ry="112" transform="rotate(-18 300 300)"
+                     stroke="rgba(194,65,90,0.34)" stroke-width="1"/>
+            <circle cx="560" cy="196" r="3.5" fill="#F5E4E7"/>
+            <circle cx="560" cy="196" r="10" fill="#C2415A" opacity="0.18"/>
+          </g>
+          <g class="orbit-b">
+            <ellipse cx="300" cy="300" rx="238" ry="164" transform="rotate(38 300 300)"
+                     stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <circle cx="126" cy="452" r="2.6" fill="#FCF6F7" opacity="0.8"/>
+          </g>
+          <g class="orbit-c">
+            <ellipse cx="300" cy="300" rx="292" ry="64" transform="rotate(6 300 300)"
+                     stroke="rgba(194,65,90,0.16)" stroke-width="1" stroke-dasharray="2 9"/>
+          </g>
+        </svg>
+
+        <div class="phone phone--back" aria-hidden="true">
+          <svg viewBox="0 0 260 540"><use href="#phone-back"></use></svg>
+          <div class="phone-glare"></div>
+        </div>
+
+        <div class="phone phone--front" aria-hidden="true">
+          <svg viewBox="0 0 260 540"><use href="#phone-front"></use></svg>
+          <div class="phone-glare"></div>
+        </div>
+
+        <span class="art-tag">Иллюстрация моделей</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ СЦЕНАРИИ ============ -->
+  <section class="section scenarios" aria-labelledby="scenarios-title">
+    <div class="container">
+      <div class="scenarios__head reveal">
+        <div>
+          <span class="section-label section-label--dot">С чего начать</span>
+          <h2 class="h2" id="scenarios-title">Три сценария — выбирайте свой</h2>
+        </div>
+        <p class="section-sub">Новая модель, зачёт старого телефона или переход с доплатой. Начните с того, что ближе.</p>
+      </div>
+
+      <div class="scenarios__grid">
+        <article class="scenario scenario--wide reveal" style="--reveal-delay:0ms">
+          <svg class="scenario__art" viewBox="0 0 140 140" fill="none" aria-hidden="true">
+            <rect x="34" y="8" width="72" height="124" rx="18" stroke="rgba(194,65,90,0.55)" stroke-width="1.4"/>
+            <rect x="44" y="20" width="52" height="88" rx="12" fill="rgba(194,65,90,0.14)"/>
+            <circle cx="70" cy="120" r="5" stroke="rgba(194,65,90,0.55)" stroke-width="1.4"/>
+            <path d="M8 60 C 30 44, 30 96, 8 80" stroke="rgba(255,255,255,0.2)" stroke-width="1.2"/>
+          </svg>
+          <span class="scenario__num">01</span>
+          <h3 class="scenario__title">Подобрать iPhone</h3>
+          <p class="scenario__text">Четыре вопроса о бюджете, задачах и памяти — и до трёх моделей для обсуждения с продавцом.</p>
+          <a class="scenario__action" href="#podbor" data-scroll>Начать подбор <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="scenario reveal" style="--reveal-delay:90ms">
+          <span class="scenario__num">02</span>
+          <h3 class="scenario__title">Продать свой</h3>
+          <p class="scenario__text">Расскажите о модели, памяти и состоянии — продавец назовёт предварительную оценку выкупа.</p>
+          <button class="scenario__action" type="button" data-open="vykup">Оценить телефон <span class="arrow" aria-hidden="true">→</span></button>
+        </article>
+
+        <article class="scenario reveal" style="--reveal-delay:180ms">
+          <span class="scenario__num">03</span>
+          <h3 class="scenario__title">Обменять с доплатой</h3>
+          <p class="scenario__text">Опишите текущий телефон и желаемую модель. Доплату согласуем после осмотра.</p>
+          <button class="scenario__action" type="button" data-open="obmen">Обсудить обмен <span class="arrow" aria-hidden="true">→</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ПОДБОР ============ -->
+  <section class="section config" id="podbor" aria-labelledby="config-title">
+    <div class="glow glow--violet" style="width:560px;height:560px;right:-180px;top:60px;opacity:.5" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section-label section-label--dot">Интерактивный подбор</span>
+        <h2 class="h2" id="config-title">Подбор за четыре шага</h2>
+        <p class="section-sub">Ответы сохраняются в браузере — можно вернуться назад или закрыть страницу и продолжить позже.</p>
+      </div>
+
+      <form class="config__card reveal" id="configForm" novalidate>
+        <div class="config__steps" id="configSteps" aria-hidden="true"></div>
+        <div class="progress" role="progressbar" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1" id="configProgressWrap">
+          <div class="progress__bar" id="configProgressBar" style="width:25%"></div>
+        </div>
+        <p class="config__counter" id="configCounter">Шаг 1 из 4</p>
+
+        <!-- Шаг 1: бюджет -->
+        <div class="config__step is-active" data-step="1">
+          <h3 class="config__step-title">Какой бюджет вы держите в голове?</h3>
+          <p class="config__step-sub">Бюджет — ориентир для разговора, а не жёсткая цена. Актуальные цены и наличие подтвердит продавец.</p>
+
+          <div class="chips" id="budgetChips" role="group" aria-label="Диапазон бюджета">
+            <button class="chip" type="button" data-budget="до 40 000 ₽" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">до 40 000 ₽</span></button>
+            <button class="chip" type="button" data-budget="40 000 – 60 000 ₽" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">40 000 – 60 000 ₽</span></button>
+            <button class="chip" type="button" data-budget="60 000 – 80 000 ₽" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">60 000 – 80 000 ₽</span></button>
+            <button class="chip" type="button" data-budget="80 000 – 100 000 ₽" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">80 000 – 100 000 ₽</span></button>
+            <button class="chip" type="button" data-budget="100 000 ₽ и выше" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">100 000 ₽ и выше</span></button>
+            <button class="chip" type="button" data-budget="Бюджет пока не определён" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">Пока не определился</span></button>
+          </div>
+
+          <div class="field" style="margin-top:18px;max-width:360px" id="budgetCustomField">
+            <label class="field__label" for="budgetCustom">Или укажите сумму, ₽</label>
+            <input class="input" id="budgetCustom" name="budgetCustom" type="text" inputmode="numeric" autocomplete="off" placeholder="Например, 75 000">
+          </div>
+        </div>
+
+        <!-- Шаг 2: приоритеты -->
+        <div class="config__step" data-step="2" hidden>
+          <h3 class="config__step-title">Что для вас важнее всего?</h3>
+          <p class="config__step-sub">Можно выбрать несколько. Если сомневаетесь — отметьте один-два ключевых пункта.</p>
+          <div class="chips chips--two" id="priorityChips" role="group" aria-label="Приоритеты"></div>
+        </div>
+
+        <!-- Шаг 3: память и состояние -->
+        <div class="config__step" data-step="3" hidden>
+          <h3 class="config__step-title">Память и состояние</h3>
+          <p class="config__step-sub">Эти поля можно пропустить — тогда подберём вариант под задачу вместе с продавцом.</p>
+
+          <div class="chips" role="group" aria-label="Память" id="memoryChips" style="margin-bottom:22px">
+            <button class="chip" type="button" data-memory="128 ГБ" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">128 ГБ</span></button>
+            <button class="chip" type="button" data-memory="256 ГБ" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">256 ГБ</span></button>
+            <button class="chip" type="button" data-memory="512 ГБ" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">512 ГБ</span></button>
+            <button class="chip" type="button" data-memory="1 ТБ" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">1 ТБ</span></button>
+            <button class="chip" type="button" data-memory="Не важно" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">Не важно</span></button>
+          </div>
+
+          <div class="chips" role="group" aria-label="Состояние" id="conditionChips">
+            <button class="chip" type="button" data-condition="Как новый" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">Как новый<span class="chip__hint">Без следов использования</span></span></button>
+            <button class="chip" type="button" data-condition="Хорошее" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">Хорошее<span class="chip__hint">Есть небольшие следы</span></span></button>
+            <button class="chip" type="button" data-condition="Не важно" aria-pressed="false"><span class="chip__dot"></span><span class="chip__label">Не важно<span class="chip__hint">Смотрите на цену</span></span></button>
+          </div>
+
+          <div style="margin-top:18px">
+            <button class="chip chip--wide" type="button" id="helpChooseChip" data-help="1" aria-pressed="false">
+              <span class="chip__dot"></span>
+              <span class="chip__label">Помогите определиться<span class="chip__hint">Не хочу выбирать память и состояние — предложите сами</span></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Шаг 4: итог и заявка -->
+        <div class="config__step" data-step="4" hidden>
+          <h3 class="config__step-title">Ваш запрос</h3>
+          <p class="config__step-sub">Проверьте детали и оставьте контакт — продавец свяжется и предложит варианты.</p>
+
+          <div class="summary" id="configSummary" aria-live="polite"></div>
+          <div class="results" id="configResults"></div>
+
+          <div class="row row--2">
+            <div class="field" id="configContactField">
+              <label class="field__label" for="configContact">Телефон или Telegram <span class="req">*</span></label>
+              <input class="input" id="configContact" name="contact" type="text" inputmode="tel" autocomplete="tel" placeholder="+7 999 000-00-00 или @nickname">
+              <span class="field__error" id="configContactError">Укажите телефон или ник в Telegram</span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="configComment">Комментарий</label>
+              <input class="input" id="configComment" name="comment" type="text" autocomplete="off" placeholder="Необязательно">
+            </div>
+          </div>
+
+          <label class="consent" id="configConsent">
+            <input type="checkbox" name="consent" id="configConsentBox">
+            <span class="consent__box" aria-hidden="true">
+              <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5.2L4.3 8.4L11 1.4" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span>Согласен на обработку моих данных, чтобы продавец мог связаться со мной по этой заявке. <a href="#" data-privacy-link target="_blank" rel="noopener">Политика обработки данных</a></span>
+            <span class="consent__error">Нужно согласие на обработку данных</span>
+          </label>
+
+          <div class="notice" id="configNotice"></div>
+        </div>
+
+        <!-- Навигация по шагам -->
+        <div class="config-nav">
+          <button class="btn btn--ghost btn--sm" type="button" id="configBack">← Назад</button>
+          <div class="config-nav__right">
+            <button class="btn btn--primary" type="button" id="configNext">
+              <span class="btn__spinner" aria-hidden="true"></span>
+              <span class="btn__label">Далее</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="config__note">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="6" stroke="#C9B6BA" stroke-width="1.2"/><path d="M7 6.2v4M7 4.1v.1" stroke="#C9B6BA" stroke-width="1.4" stroke-linecap="round"/></svg>
+          <span>Справочные характеристики и подсказки не подтверждают наличие конкретного телефона. Цену, память и состояние продавец подтверждает в переписке.</span>
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ ОБМЕН ============ -->
+  <section class="exchange" id="obmen" aria-labelledby="exchange-title">
+    <div class="container exchange__grid">
+      <div class="reveal">
+        <span class="section-label section-label--dot">Обмен с доплатой</span>
+        <h2 class="exchange__title" id="exchange-title">Пора на следующий.</h2>
+        <p class="exchange__text">Расскажите о вашем iPhone и модели, на которую хотите перейти.</p>
+
+        <ul class="exchange__list">
+          <li>Оценка по описанию и фото</li>
+          <li>Доплата — после осмотра</li>
+          <li>Без обязательств</li>
+        </ul>
+
+        <button class="btn btn--primary" type="button" data-open="obmen">
+          Обсудить обмен
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <div class="exchange__art reveal" style="--reveal-delay:120ms" role="img"
+           aria-label="Иллюстрация: два смартфона, соединённые тонкой световой линией.">
+        <div class="art-floor" aria-hidden="true"></div>
+
+        <div class="exchange-phone exchange-phone--a" aria-hidden="true">
+          <svg viewBox="0 0 260 540"><use href="#phone-back"></use></svg>
+        </div>
+        <div class="exchange-phone exchange-phone--b" aria-hidden="true">
+          <svg viewBox="0 0 260 540"><use href="#phone-front"></use></svg>
+        </div>
+
+        <svg class="bridge" viewBox="0 0 200 80" fill="none" aria-hidden="true">
+          <path class="bridge-line" d="M4 62 C 52 6, 148 6, 196 62"/>
+          <circle cx="100" cy="24" r="3" fill="#FBF3F4"/>
+          <circle cx="100" cy="24" r="10" fill="#C2415A" opacity="0.22"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ПРОДАВЕЦ / АВИТО ============ -->
+  <section class="section" id="avito" aria-labelledby="seller-title">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section-label section-label--dot">Продавец и Авито</span>
+        <h2 class="h2" id="seller-title">Все сделки — открыто, на Авито</h2>
+        <p class="section-sub">Сайт собирает запросы. Актуальные объявления, наличие и отзывы смотрите в профиле продавца.</p>
+      </div>
+
+      <div class="seller__grid">
+        <div class="seller__card reveal">
+          <div class="seller__name">
+            <h3 data-seller-name>I’PORT</h3>
+          </div>
+          <p class="seller__city" data-seller-city>
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 12.5c2.6-2.6 4-4.7 4-6.6A4 4 0 0 0 3 5.9c0 1.9 1.4 4 4 6.6Z" stroke="#C9B6BA" stroke-width="1.1"/><circle cx="7" cy="5.8" r="1.4" stroke="#C9B6BA" stroke-width="1.1"/></svg>
+            <span data-seller-city-text>Москва</span>
+          </p>
+
+          <p class="seller__about" data-seller-about></p>
+
+          <div class="seller__actions">
+            <a class="btn btn--avito" href="#" data-avito-link target="_blank" rel="noopener nofollow">
+              Объявления и отзывы на Авито
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <ul class="terms" data-seller-terms></ul>
+        </div>
+
+        <div class="seller__side">
+          <div class="seller__panel reveal" style="--reveal-delay:90ms">
+            <h4>Как это работает</h4>
+            <p><strong>Сайт — только для запросов.</strong> Здесь вы подбираете модель и оставляете контакт, а актуальные объявления и цены всегда открыты в профиле на Авито.</p>
+            <div class="stat-row">
+              <span class="badge">Без регистрации</span>
+              <span class="badge">Ответ в переписке</span>
+              <span class="badge">Осмотр до оплаты</span>
+            </div>
+          </div>
+
+          <div class="seller__panel reveal" style="--reveal-delay:160ms">
+            <h4>Что можно спросить</h4>
+            <p>Наличие и цену конкретной модели, состояние и память, оценку вашего телефона для выкупа или обмена. Просто оставьте заявку — продавец ответит лично.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ КАК ЭТО РАБОТАЕТ ============ -->
+  <section class="section" aria-labelledby="how-title" style="padding-top:0">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section-label section-label--dot">Как это работает</span>
+        <h2 class="h2" id="how-title">Коротко о процессе</h2>
+      </div>
+
+      <ol class="how__list">
+        <li class="how-step reveal" style="--reveal-delay:0ms">
+          <div class="how-step__num">01</div>
+          <h3 class="how-step__title">Заявка</h3>
+          <p class="how-step__text">Вы отвечаете на вопросы подбора или заполняете форму выкупа и обмена. Контакт — телефон или Telegram.</p>
+        </li>
+        <li class="how-step reveal" style="--reveal-delay:90ms">
+          <div class="how-step__num">02</div>
+          <h3 class="how-step__title">Диалог</h3>
+          <p class="how-step__text">Продавец уточняет детали и присылает варианты, которые есть сейчас. Цена и наличие обсуждаются лично.</p>
+        </li>
+        <li class="how-step reveal" style="--reveal-delay:180ms">
+          <div class="how-step__num">03</div>
+          <h3 class="how-step__title">Осмотр</h3>
+          <p class="how-step__text">Телефон проверяем при встрече: экран, корпус, аккумулятор, работоспособность. Выкуп — после проверки.</p>
+        </li>
+        <li class="how-step reveal" style="--reveal-delay:270ms">
+          <div class="how-step__num">04</div>
+          <h3 class="how-step__title">Сделка</h3>
+          <p class="how-step__text">Обмен с доплатой или покупка. Объявления и отзывы остаются в профиле на Авито.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="faq__grid">
+        <div class="reveal">
+          <span class="section-label section-label--dot">FAQ</span>
+          <h2 class="h2" id="faq-title">Частые вопросы</h2>
+          <p class="section-sub">Если ответа нет — напишите в Telegram или оставьте контакт в форме ниже.</p>
+        </div>
+
+        <div class="faq__list reveal" style="--reveal-delay:120ms">
+          <div class="faq-item">
+            <button class="faq-item__btn" type="button" aria-expanded="false">
+              Могу ли я купить телефон прямо на сайте?
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__panel">
+              <div class="faq-item__inner">
+                <p>Сайт собирает запросы и не ведёт продажу. Актуальные объявления, наличие и цены открыты в профиле продавца на Авито — там же заключаются сделки.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__btn" type="button" aria-expanded="false">
+              Насколько точна цена в подборе?
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__panel">
+              <div class="faq-item__inner">
+                <p>В подборе нет цен: бюджет передаётся продавцу как пожелание. Стоимость конкретной модели подтверждается в переписке и зависит от наличия, памяти и состояния.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__btn" type="button" aria-expanded="false">
+              Вы выкупаете телефоны с дефектами?
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__panel">
+              <div class="faq-item__inner">
+                <p>Отметьте в форме выкупа неисправности и ремонты — продавец посмотрит описание и скажет, что возможно. Окончательное решение и цена — после осмотра.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__btn" type="button" aria-expanded="false">
+              Нужны ли пароль или Apple ID?
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__panel">
+              <div class="faq-item__inner">
+                <p>Нет. Для первичной заявки достаточно модели, памяти и состояния. Никакие пароли, коды и данные учётной записи на сайте не запрашиваются и не передаются.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__btn" type="button" aria-expanded="false">
+              Как быстро придёт ответ?
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__panel">
+              <div class="faq-item__inner">
+                <p>Заявка приходит продавцу в Telegram. Ответ — в рабочем порядке, обычно в тот же день. Если удобнее написать самостоятельно, укажите Telegram в форме или нажмите «Написать в Telegram».</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-item__btn" type="button" aria-expanded="false">
+              Откуда берутся изображения на сайте?
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-item__panel">
+              <div class="faq-item__inner">
+                <p>Все изображения смартфонов на странице — общие иллюстрации моделей, нарисованные векторно. Это не фотографии конкретного товара; фактическое состояние подтверждается в переписке и на Авито.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ КОНТАКТЫ ============ -->
+  <section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+    <div class="glow glow--violet" style="width:480px;height:480px;left:-160px;bottom:-120px;opacity:.45" aria-hidden="true"></div>
+    <div class="container contacts__grid">
+      <div class="reveal">
+        <span class="section-label section-label--dot">Контакты</span>
+        <h2 class="h2" id="contacts-title">Оставьте контакт — продавец ответит</h2>
+        <p class="section-sub">Достаточно телефона или ника в Telegram. Без регистрации и лишних вопросов.</p>
+        <div class="contact-list" data-contact-list></div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" style="--reveal-delay:120ms" novalidate>
+        <h3>Задать вопрос</h3>
+        <p>Опишите задачу в двух словах — продавец вернётся с предложением.</p>
+
+        <div class="row row--2">
+          <div class="field" id="contactNameField" style="grid-column:1/-1">
+            <label class="field__label" for="contactContact">Телефон или Telegram <span class="req">*</span></label>
+            <input class="input" id="contactContact" name="contact" type="text" inputmode="tel" autocomplete="tel" placeholder="+7 999 000-00-00 или @nickname">
+            <span class="field__error">Укажите телефон или ник в Telegram</span>
+          </div>
+        </div>
+
+        <div class="row row--2">
+          <div class="field">
+            <label class="field__label" for="contactName">Как к вам обращаться</label>
+            <input class="input" id="contactName" name="name" type="text" autocomplete="name" placeholder="Необязательно">
+          </div>
+          <div class="field">
+            <label class="field__label" for="contactTopic">Тема</label>
+            <select class="select" id="contactTopic" name="topic">
+              <option value="Подбор iPhone">Подбор iPhone</option>
+              <option value="Выкуп телефона">Выкуп телефона</option>
+              <option value="Обмен с доплатой">Обмен с доплатой</option>
+              <option value="Другое">Другое</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label class="field__label" for="contactMessage">Сообщение</label>
+            <textarea class="textarea" id="contactMessage" name="message" placeholder="Например: нужен iPhone на 256 ГБ до 70 000 ₽"></textarea>
+          </div>
+        </div>
+
+        <label class="consent" id="contactConsent">
+          <input type="checkbox" name="consent" id="contactConsentBox">
+          <span class="consent__box" aria-hidden="true">
+            <svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5.2L4.3 8.4L11 1.4" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span>Согласен на обработку моих данных, чтобы продавец мог связаться со мной. <a href="#" data-privacy-link target="_blank" rel="noopener">Политика обработки данных</a></span>
+          <span class="consent__error">Нужно согласие на обработку данных</span>
+        </label>
+
+        <button class="btn btn--primary btn--block" type="submit" id="contactSubmit">
+          <span class="btn__spinner" aria-hidden="true"></span>
+          <span class="btn__label">Отправить</span>
+        </button>
+
+        <div class="notice" id="contactNotice" style="margin-top:16px"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ============ ПОДВАЛ ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="#top" aria-label="I’PORT — наверх">
+          <span class="logo__mark" aria-hidden="true">I’</span>
+          <span class="logo__name">
+            <span class="logo__title" data-brand-name>I’PORT</span>
+            <span class="logo__tag" data-brand-tagline>Независимый подбор iPhone</span>
+          </span>
+        </a>
+        <p class="footer__about" data-seller-about></p>
+      </div>
+
+      <div>
+        <h5>Разделы</h5>
+        <div class="footer__links">
+          <a href="#podbor">Подбор iPhone</a>
+          <a href="#obmen">Обмен с доплатой</a>
+          <a href="#avito">Продавец и Авито</a>
+          <a href="#faq">Вопросы и ответы</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+      </div>
+
+      <div>
+        <h5>Действия</h5>
+        <div class="footer__links">
+          <button type="button" data-open="vykup">Оценить свой телефон</button>
+          <button type="button" data-open="obmen">Обсудить обмен</button>
+          <a href="#" data-avito-link target="_blank" rel="noopener nofollow">Объявления на Авито</a>
+          <a href="#" data-privacy-link target="_blank" rel="noopener" data-privacy-label>Политика обработки данных</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span data-year>2026</span> <span data-brand-name>I’PORT</span>. Изображения смартфонов — иллюстрации моделей, а не фотографии конкретного товара. Независимый продавец, не аффилирован с Apple Inc. iPhone — товарный знак Apple Inc.</p>
+      <p>Сайт собирает заявки. Актуальные объявления и отзывы — на Авито.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ МОДАЛКА: ВЫКУП (пошаговый мастер) ============ -->
+<dialog class="modal" id="modalVykup" aria-labelledby="vykupTitle">
+  <div class="modal__wrap">
+    <div class="modal__panel modal__panel--wide">
+      <div class="modal__head">
+        <h2 class="modal__title" id="vykupTitle">Оценить свой iPhone</h2>
+        <p class="modal__sub">Несколько коротких вопросов — и продавец назовёт предварительную оценку. Цена подтверждается после осмотра.</p>
+        <button class="modal__close" type="button" data-close-modal aria-label="Закрыть">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="wizard" data-wizard="vykup">
+        <div class="wizard__top">
+          <div class="progress" role="progressbar" aria-valuemin="1" aria-valuenow="1" data-wizard-progress>
+            <div class="progress__bar" data-wizard-bar style="width:0%"></div>
+          </div>
+          <p class="wizard__counter" data-wizard-counter>Шаг 1</p>
+        </div>
+        <div class="modal__body wizard__body" data-wizard-body></div>
+        <div class="wizard__notice" data-wizard-notice></div>
+      </div>
+
+      <div class="modal__footer wizard__footer">
+        <button class="btn btn--ghost btn--sm" type="button" data-wizard-back>← Назад</button>
+        <button class="btn btn--primary" type="button" data-wizard-next>
+          <span class="btn__spinner" aria-hidden="true"></span>
+          <span class="btn__label">Далее</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<!-- ============ МОДАЛКА: ОБМЕН (пошаговый мастер) ============ -->
+<dialog class="modal" id="modalObmen" aria-labelledby="obmenTitle">
+  <div class="modal__wrap">
+    <div class="modal__panel modal__panel--wide">
+      <div class="modal__head">
+        <h2 class="modal__title" id="obmenTitle">Обмен с доплатой</h2>
+        <p class="modal__sub">Расскажите, какой iPhone у вас сейчас и на какой хотите перейти. Доплату согласуем после осмотра.</p>
+        <button class="modal__close" type="button" data-close-modal aria-label="Закрыть">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="wizard" data-wizard="obmen">
+        <div class="wizard__top">
+          <div class="progress" role="progressbar" aria-valuemin="1" aria-valuenow="1" data-wizard-progress>
+            <div class="progress__bar" data-wizard-bar style="width:0%"></div>
+          </div>
+          <p class="wizard__counter" data-wizard-counter>Шаг 1</p>
+        </div>
+        <div class="modal__body wizard__body" data-wizard-body></div>
+        <div class="wizard__notice" data-wizard-notice></div>
+      </div>
+
+      <div class="modal__footer wizard__footer">
+        <button class="btn btn--ghost btn--sm" type="button" data-wizard-back>← Назад</button>
+        <button class="btn btn--primary" type="button" data-wizard-next>
+          <span class="btn__spinner" aria-hidden="true"></span>
+          <span class="btn__label">Далее</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast-host" id="toastHost" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/catalog.js"></script>
+<script src="assets/js/sender.js"></script>
+<script src="assets/js/wizards.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
